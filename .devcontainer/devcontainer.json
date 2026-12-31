@@ -1,6 +1,6 @@
 {
   "name": "ESP8266 PlatformIO",
-  "image": "https://microsoft.com",
+  "image": "",
   "features": {
     "ghcr.io/devcontainers/features/common-utils:2": {}
   },
