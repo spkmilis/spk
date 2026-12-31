@@ -1,0 +1,15 @@
+{
+  "name": "ESP8266 PlatformIO",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  "postCreateCommand": "pip install platformio",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "platformio.platformio-ide"
+      ]
+    }
+  }
+}
